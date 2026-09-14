@@ -65,19 +65,24 @@ export const education = {
 };
 
 export const experience = [
-  {
-    title: "Data Science Internship",
-    company: "Index IT Hub",
-    duration: "3 months",
-    dates: "[DATA SCIENCE START DATE] — [DATA SCIENCE END DATE]",
-    focus: ["Data Science", "Python", "Data Analysis", "Machine Learning", "Deep Learning", "Artificial Intelligence"],
-    responsibilities: ["Worked with Python and data science workflows.", "Worked on data analysis / machine learning related tasks."],
-  },
+{
+title: "Data Science Internship",
+company: "Index IT Hub",
+duration: "3 months",
+dates: "10/07/2025 — 12/10/2025",
+focus: ["Python", "Data Analysis", "Data Visualization", "Machine Learning", "AI"],
+responsibilities: [
+"Performed data analysis and visualization using Python.",
+"Applied machine learning algorithms to real-world problems.",
+"Analyzed datasets to derive actionable insights and created reports and presentations."
+]
+}
+,
   {
     title: "Vue.js / Nuxt.js Internship",
     company: "Saauzi Smart Solutions Pvt. Ltd.",
     duration: "3 months",
-    dates: "[VUE.JS START DATE] — [VUE.JS END DATE]",
+    dates: "21/12/2025 — 21/03/2026",
     focus: ["Vue.js", "Nuxt.js", "Frontend Development", "Web Applications"],
     responsibilities: ["Developed frontend interfaces using Vue.js and Nuxt.js.", "Worked on web application/frontend development."],
   },
